@@ -1,0 +1,10 @@
+# 统一换行符：仓库内一律 LF，避免 Windows 提交把整份文件标成改动
+* text=auto eol=lf
+
+# Notebook 是 JSON 文本，按文本处理便于 diff；但不要在 diff 里展开 base64 图片
+*.ipynb text
+*.ipynb -diff
+
+*.svg text
+*.png binary
+*.pdf binary
