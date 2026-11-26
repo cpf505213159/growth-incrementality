@@ -1,0 +1,7 @@
+{
+  "media_rows": 79,
+  "media_cols": 219,
+  "sales_rows": 42,
+  "sales_cols": 20,
+  "note": "营销组合原始周表为多级合并表头（含大量 Unnamed 列），需按业务清洗后建模；本仓库主分析使用同构的仿真面板数据演示 MMM/DiD 方法。"
+}

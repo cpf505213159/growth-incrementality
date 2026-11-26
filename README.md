@@ -208,3 +208,10 @@ pip install -r requirements.txt
 <p align="center">
   <sub>项目背景、技能映射与面试讲法见 <a href="docs/01-project-brief.md">docs/01-project-brief.md</a></sub>
 </p>
+
+## 真实公开数据集
+
+本仓库在 `data/real/` 附带**真实公开数据集**（来源、许可与字段说明见 `data/real/SOURCES.md`）。
+运行 `python src/real_data_analysis.py` 可基于真实数据复现统计概览，输出到 `outputs/real_metrics.json` 与 `reports/real-data-notes.md`。
+
+> 说明：`data/`、`outputs/metrics.json` 中的主结果是脱敏/仿真案例，用于稳定演示方法论；`data/real/` 使用公开真实数据集验证同一套方法在真实数据上可运行。
